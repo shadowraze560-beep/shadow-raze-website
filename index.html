@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHADOW RAZE | Official Gaming</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080811;
+  color: white;
+}
+
+header {
+  background: #11111e;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 2px solid #a020f0;
+}
+
+.logo {
+  color: #c15cff;
+  font-size: 27px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #c15cff;
+}
+
+section {
+  padding: 75px 8%;
+  scroll-margin-top: 80px;
+}
+
+.hero {
+  min-height: 520px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background:
+    radial-gradient(circle at center, #40105e 0%, #15102b 40%, #080811 80%);
+}
+
+.hero h1 {
+  font-size: clamp(40px, 8vw, 75px);
+  color: #d18aff;
+  text-shadow: 0 0 25px #9c27ff;
+}
+
+.hero p {
+  margin: 20px 0;
+  color: #ddd;
+  font-size: 18px;
+}
+
+.btn {
+  display: inline-block;
+  background: #a020f0;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 7px;
+  text-decoration: none;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #d000ff;
+}
+
+h2 {
+  text-align: center;
+  color: #c15cff;
+  font-size: 35px;
+  margin-bottom: 35px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: #171727;
+  border: 1px solid #582477;
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 0 20px #7b20b5;
+}
+
+.card h3 {
+  color: #d18aff;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #ccc;
+  line-height: 1.6;
+}
+
+.icon {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.about {
+  text-align: center;
+  max-width: 850px;
+  margin: auto;
+  line-height: 1.8;
+  color: #ddd;
+}
+
+form {
+  max-width: 550px;
+  margin: auto;
+  display: grid;
+  gap: 15px;
+}
+
+input, textarea {
+  padding: 14px;
+  background: #171727;
+  border: 1px solid #8d39bd;
+  border-radius: 6px;
+  color: white;
+  font-size: 15px;
+}
+
+button {
+  padding: 14px;
+  background: #a020f0;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+footer {
+  background: #11111e;
+  padding: 30px;
+  text-align: center;
+  color: #aaa;
+  border-top: 1px solid #67258b;
+}
+
+footer span {
+  color: #c15cff;
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+  }
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">SHADOW RAZE</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#gaming">Gaming Videos</a>
+    <a href="#cricket">Cricket Updates</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+  <h1>SHADOW RAZE</h1>
+  <p>ENTER THE WORLD OF GAMING & CRICKET</p>
+  <p>Gaming | Cricket | Entertainment</p>
+  <a class="btn" href="#gaming">EXPLORE NOW</a>
+</section>
+
+<!-- GAMING -->
+<section id="gaming">
+  <h2>🎮 Gaming Videos</h2>
+
+  <div class="grid">
+    <div class="card">
+      <div class="icon">🔥</div>
+      <h3>Battle Royale</h3>
+      <p>Epic gameplay, exciting matches and gaming highlights.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">⚔️</div>
+      <h3>Action Games</h3>
+      <p>Discover amazing action and adventure gaming content.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🏆</div>
+      <h3>Gaming Highlights</h3>
+      <p>Watch exciting moments and memorable victories.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CRICKET -->
+<section id="cricket">
+  <h2>🏏 Cricket Updates</h2>
+
+  <div class="grid">
+    <div class="card">
+      <div class="icon">🏏</div>
+      <h3>Match Updates</h3>
+      <p>Follow cricket match news and important updates.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🇮🇳</div>
+      <h3>Team India</h3>
+      <p>Celebrate Team India's cricket journey and achievements.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🎤</div>
+      <h3>Cricket Rap</h3>
+      <p>Enjoy exciting cricket rap lines and sports entertainment.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Shadow Raze</h2>
+
+  <div class="about">
+    <p>
+      Welcome to SHADOW RAZE!
+
+      Shadow Raze is a gaming and cricket entertainment brand.
+      Our goal is to share exciting gaming videos, cricket updates,
+      sports content and entertaining moments.
+
+      Join the Shadow Raze journey and become part of our community!
+    </p>
+
+    <br>
+    <h3 style="color:#c15cff">PLAY HARD. DREAM BIG.</h3>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Us</h2>
+
+  <form id="contactForm">
+    <input id="name" type="text" placeholder="Your Name" required>
+    <input id="email" type="email" placeholder="Your Email" required>
+    <textarea id="message" rows="5"
+      placeholder="Write your message..." required></textarea>
+    <button type="submit">SEND MESSAGE</button>
+  </form>
+  <p id="formStatus" style="text-align:center;margin-top:15px;color:#d18aff"></p>
+</section>
+
+<footer>
+  <p>© 2026 <span>SHADOW RAZE</span>. All Rights Reserved.</p>
+  <p>Gaming | Cricket | Entertainment</p>
+</footer>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit",
+function(event) {
+  event.preventDefault();
+
+  const name = document.getElementById("name").value;
+  const email = document.getElementById("email").value;
+  const message = document.getElementById("message").value;
+
+  const subject = encodeURIComponent("Website Contact Message");
+  const body = encodeURIComponent(
+    "Name: " + name +
+    "\nEmail: " + email +
+    "\nMessage: " + message
+  );
+
+  // Replace with your own email address
+  window.location.href =
+    "mailto:YOUR_EMAIL@example.com?subject=" +
+    subject + "&body=" + body;
+});
+</script>
+
+</body>
+</html>
